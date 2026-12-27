@@ -1,0 +1,8 @@
+ESTRUTURA PRO 4.3.0 | versão para testes
+1. Antes de atualizar, exporte a pasta de projetos na versão anterior (Projetos salvos > Exportar pasta). Arquivos HTML ou hospedagens diferentes podem ter armazenamento separado.
+2. Use um repositório GitHub Pages exclusivo: sugestão de nome estrutura-pro. Extraia o ZIP e envie TODOS os arquivos da raiz, inclusive os 3 PNG. Não envie apenas index.html.
+3. Abra Settings > Pages no repositório, selecione publicação da branch main, pasta / (root). Depois de publicar, abra o link HTTPS e instale pelo menu do Chrome (Instalar app / Adicionar à tela inicial).
+4. A versão HTML avulsa funciona localmente, mas não instala PWA. Para autenticar, use a publicação HTTPS em henriquefurcin-cell.github.io. A instalação depende do navegador e da publicação.
+5. Na montagem, toque IA. O painel não bloqueia toda a tela. Para os comandos, escolha peça/etapa na montagem, fale ou digite, revise, confirme. As alterações são revertíveis pelo histórico.
+6. O modo local está disponível sem conta. IA online depende de liberação privada no Primary; a conta Furcin Apps pode entrar após publicar, mas a interpretação externa ficará suspensa enquanto não for autorizada.
+7. O peso e as medidas são estimativas/modelagem geométrica, não cálculo de resistência. Confira cortes, tolerâncias, resistência, soldas e montagem real.
