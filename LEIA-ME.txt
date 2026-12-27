@@ -1,8 +1,32 @@
-ESTRUTURA PRO 4.3.0 | versão para testes
-1. Antes de atualizar, exporte a pasta de projetos na versão anterior (Projetos salvos > Exportar pasta). Arquivos HTML ou hospedagens diferentes podem ter armazenamento separado.
-2. Use um repositório GitHub Pages exclusivo: sugestão de nome estrutura-pro. Extraia o ZIP e envie TODOS os arquivos da raiz, inclusive os 3 PNG. Não envie apenas index.html.
-3. Abra Settings > Pages no repositório, selecione publicação da branch main, pasta / (root). Depois de publicar, abra o link HTTPS e instale pelo menu do Chrome (Instalar app / Adicionar à tela inicial).
-4. A versão HTML avulsa funciona localmente, mas não instala PWA. Para autenticar, use a publicação HTTPS em henriquefurcin-cell.github.io. A instalação depende do navegador e da publicação.
-5. Na montagem, toque IA. O painel não bloqueia toda a tela. Para os comandos, escolha peça/etapa na montagem, fale ou digite, revise, confirme. As alterações são revertíveis pelo histórico.
-6. O modo local está disponível sem conta. IA online depende de liberação privada no Primary; a conta Furcin Apps pode entrar após publicar, mas a interpretação externa ficará suspensa enquanto não for autorizada.
-7. O peso e as medidas são estimativas/modelagem geométrica, não cálculo de resistência. Confira cortes, tolerâncias, resistência, soldas e montagem real.
+ESTRUTURA PRO 4.4.0 | aproveitamento de barras comerciais
+
+ATUALIZAÇÃO DAS VERSÕES 4.3.x / 4.4.0
+1. Faça backup: Projetos salvos > Exportar pasta.
+2. Extraia este ZIP. No repositório estrutura-pro, substitua index.html e sw.js pelos novos arquivos (ou envie os sete arquivos do pacote na raiz).
+3. Aguarde a publicação do GitHub Pages e abra o aplicativo no mesmo endereço. Feche e reabra o app para carregar a nova versão. Confira 4.4.0 no cabeçalho.
+4. Selecione uma peça da etapa da mesa e abra IA. Diga ou digite:
+   Acrescente um quadro inferior de metalon 20x20x1,5 a 300 mm do chão
+5. O motor local identifica quatro pés verticais em retângulo, calcula os quatro cortes entre as faces e apresenta a prévia. A altura significa a folga até a face inferior dos perfis a partir da base dos pés.
+6. Confira e toque Aplicar. As peças são independentes se a etapa não estiver toda unida; se a etapa já estiver inteiramente unida, entram no mesmo conjunto. Desfazer remove os quatro reforços em uma operação. Não altera etapas externas.
+7. Aceita a transcrição de voz "metalon 20 20 de 1,5", "metalon 2020 de 1,5" e complemento "com 300 mm de altura do chão". Confira sempre as medidas na prévia. Se faltar seção, parede ou altura, a IA pede a medida e mantém os dados informados. Não usa créditos online nesse comando. O login e a integração existentes permanecem.
+8. A função aceita quatro pés verticais retos em retângulo, com faces alinhadas, sem interferências, bloqueios ou ligações externas. Não calcula resistência, soldas, tolerância ou perdas de corte.
+
+Para instalação nova: envie os sete arquivos da raiz e ative Settings > Pages, branch main, / (root). Abra a página HTTPS no Chrome e use Instalar app. A versão HTML avulsa não instala PWA.
+
+NOVIDADE 4.3.3 — CONSULTA LOCAL DE APROVEITAMENTO
+Selecione uma peça da mesa e diga: "Quantas barras preciso comprar para fabricar essa mesa?"
+O assistente considera inicialmente barras de 6.000 mm e pergunta qual a perda de serra. Responda, por exemplo, "3 mm" (use a perda real da sua serra).
+Pedido completo: "Quantas barras de 6 m preciso comprar para o projeto com serra de 3 mm?"
+Para incluir só as peças de uma etapa, diga "para a mesa" ou "para a etapa" depois de selecionar uma peça dessa etapa. Para a montagem inteira use "para o projeto".
+O relatório agrupa os perfis retos por material e seção, calcula a compra, cortes, perda e sobra por barra. Informa se o mínimo foi demonstrado ou se somente um plano viável foi encontrado. Não consome créditos e não modifica a montagem.
+Chapas, detalhes especiais e peças que não cabem na barra são informados separadamente. Não considera refilo, cortes em ângulo, tolerâncias ou sobras já em estoque. Informe a perda real e confira o plano antes de cortar.
+
+CORREÇÃO 4.3.4 — DITADO DA PERDA DA SERRA
+Após perguntar quantas barras precisa comprar, o assistente aceita "é barra de 6 m pode descontar 3 mm do corte", "3 mm por corte", "a perda é de 3 mm", entre outras respostas naturais. A consulta e as medidas ficam no modo local. Pode usar o pedido completo da seção anterior também.
+
+CORREÇÃO 4.3.5 — CONTEXTO E RESPOSTAS NATURAIS
+Aceita "barras de 6 m e 3 mm de corte de serra" como complemento (mantém a etapa ou seleção da pergunta anterior) ou como consulta independente do projeto inteiro. Uma pergunta de barras não reconhecida mantém o escopo identificado, mas solicita dados válidos em vez de inferir medidas. Continua sem consumir créditos na consulta local.
+
+NOVIDADE 4.4.0 — CENTRAL DE FERRAMENTAS IA
+A IA online agora retorna uma operação estruturada do catálogo de 28 ferramentas, ou uma pergunta. A validação local e a aprovação continuam obrigatórias; não há execução de código da IA. Conector 4.4 separado da 4.3, já publicado no Primary e usando o mesmo piloto e limites. Não há aumento de créditos.
+Após publicar, abra 4.4.0, entre no Furcin Apps e habilite pedidos livres online. Em um projeto de teste, peça "Gostaria que você preparasse uma chapa retangular de 300 por 200 milímetros, espessura de 3 milímetros". Confira a prévia. Selecione uma peça independente e peça "Levante essa peça dez centímetros a partir de onde ela está". Verifique deslocamento Z=100 mm. Consulte "Quanto pesa o projeto?" para testar o modo local. A IA de foto/vídeo e os novos detalhes de chapa ainda não fazem parte desta versão.
