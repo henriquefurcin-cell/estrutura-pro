@@ -1,5 +1,5 @@
 const PREFIX='estrutura-pro-'+self.registration.scope+'-';
-const CACHE=PREFIX+'4.31.0';
+const CACHE=PREFIX+'4.32.0';
 const root=new URL('./',self.location.href);
 const index=new URL('index.html',root).href;
 const assets=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png'].map(x=>new URL(x,root).href);
